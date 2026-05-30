@@ -12,6 +12,7 @@
     </section>
 
     <footer id="footer" class="footer">
+        <div class="container">These is a Testing of NT Hosting Child Theme!</div>
         <div class="container">
             <ul class="list-inline text-center float-lg-right">
                 {include file="$template/includes/social-accounts.tpl"}
