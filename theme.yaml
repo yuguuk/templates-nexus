@@ -1,8 +1,10 @@
 # WHMCS Nexus Theme Configuration File
 
-name: "Nexus"
-description: "The Default Theme for WHMCS 9.0"
-author: "WHMCS Limited"
+name: "NT Hosting"
+description: "Native Technologies Ltd Hosting Theme"
+author: "Native Technologies Limited"
+config:
+  parent: nexus
 properties:
   serverSidePagination: false # Defines client side will handle pagination
 provides:
